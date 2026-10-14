@@ -16,6 +16,7 @@ export function Services() {
     {
       icon: <Warehouse className="w-12 h-12" />,
       title: "Industrial Warehouse & Concrete Floors",
+    alt: "Industrial warehouse concrete floors Cincinnati OH — Cincinnati Landworks LLC",
       description: "Industrial-grade concrete floors for warehouses, distribution centers, and manufacturing facilities across the Cincinnati Tri-State area. Built to handle forklift traffic, heavy loads, and constant use.",
       features: [
         "High PSI concrete for maximum durability",
@@ -28,6 +29,7 @@ export function Services() {
     {
       icon: <Building2 className="w-12 h-12" />,
       title: "Commercial Concrete Footings & Foundations",
+    alt: "Commercial concrete footings and foundations Cincinnati OH — Cincinnati Landworks LLC",
       description: "Commercial concrete footings, walls, and foundations for businesses, industrial facilities, and commercial buildings across Cincinnati OH, KY & IN. Built to code, engineered for lasting structural integrity.",
       features: [
         "Engineered foundation design",
@@ -40,6 +42,7 @@ export function Services() {
     {
       icon: <Truck className="w-12 h-12" />,
       title: "Commercial Parking Lots, Pavement & Curb and Gutter",
+    alt: "Commercial concrete parking lot and pavement Cincinnati OH — Cincinnati Landworks LLC",
       description: "Commercial pavement, parking lot concrete, curb and gutter installation, and concrete replacement for businesses across Southwest Ohio, Northern Kentucky, and Southeast Indiana.",
       features: [
         "Proper slope for drainage",
@@ -52,6 +55,7 @@ export function Services() {
     {
       icon: <Settings className="w-12 h-12" />,
       title: "Concrete Crack Repair, Replacement & Maintenance",
+    alt: "Commercial concrete crack repair and maintenance Cincinnati OH — Cincinnati Landworks LLC",
       description: "Expert commercial concrete crack repair, slab leveling, and concrete replacement for businesses in Cincinnati OH, KY & IN. We restore structural integrity and extend the life of your concrete investment.",
       features: [
         "Crack injection and sealing",
@@ -64,6 +68,7 @@ export function Services() {
     {
       icon: <Shield className="w-12 h-12" />,
       title: "Commercial Sidewalks, Flatwork & Loading Docks",
+    alt: "Commercial concrete sidewalks flatwork and loading docks Cincinnati OH — Cincinnati Landworks LLC",
       description: "Commercial concrete flatwork, sidewalks, and loading dock installation for businesses across the Cincinnati Tri-State area. ADA-compliant, slip-resistant, and built to last.",
       features: [
         "ADA compliance expertise",
@@ -76,6 +81,7 @@ export function Services() {
     {
       icon: <Zap className="w-12 h-12" />,
       title: "Commercial Drainage & Storm Sewer Systems",
+    alt: "Commercial concrete drainage and storm sewer systems Cincinnati OH — Cincinnati Landworks LLC",
       description: "Commercial drainage systems, storm sewer concrete repair, and water management solutions for businesses across Hamilton County OH, Northern KY, and SE Indiana.",
       features: [
         "Custom drainage design",
@@ -143,7 +149,7 @@ export function Services() {
                   <div className="relative h-[400px] rounded-lg overflow-hidden shadow-xl">
                     <ImageWithFallback
                       src={service.image}
-                      alt={service.title}
+                      alt={service.alt || service.title}
                       className="w-full h-full object-cover"
                     />
                   </div>

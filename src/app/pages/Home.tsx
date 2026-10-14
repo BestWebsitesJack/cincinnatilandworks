@@ -102,18 +102,21 @@ export function Home() {
               {
                 icon: <Warehouse className="w-12 h-12" />,
                 title: "Industrial Warehouse Flooring",
+              alt: "Industrial warehouse concrete flooring Cincinnati OH — Cincinnati Landworks LLC",
                 description: "Industrial-grade concrete floors built for warehouses, manufacturing facilities, and distribution centers across the Cincinnati Tri-State area.",
                 image: "/Flooring.png"
               },
               {
                 icon: <Building2 className="w-12 h-12" />,
                 title: "Concrete Footings & Foundations",
+              alt: "Commercial concrete footings and foundations Cincinnati OH — Cincinnati Landworks LLC",
                 description: "Commercial concrete footings, walls, and foundations engineered for lasting structural integrity on every job.",
                 image: "/Concretefoundations.png"
               },
               {
                 icon: <ShieldCheck className="w-12 h-12" />,
                 title: "Commercial Parking Lots & Pavement",
+              alt: "Commercial concrete parking lot Cincinnati OH — Cincinnati Landworks LLC",
                 description: "Commercial pavement, parking lot concrete, curb and gutter, and concrete replacement for businesses across SW Ohio, Northern KY, and SE Indiana.",
                 image: "/kroger.JPG"
               },
@@ -122,7 +125,7 @@ export function Home() {
                 <div className="relative h-48 overflow-hidden">
                   <ImageWithFallback
                     src={service.image}
-                    alt={service.title}
+                    alt={service.alt || service.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
